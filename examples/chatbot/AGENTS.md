@@ -108,15 +108,15 @@ interface ManicPlugin {
 
 ### First-Party Plugins
 
-| Package | Purpose |
-| :--- | :--- |
+| Package             | Purpose                                   |
+| :------------------ | :---------------------------------------- |
 | `@manicjs/tailwind` | Tailwind CSS v4 via `bun-plugin-tailwind` |
-| `@manicjs/unocss` | UnoCSS via `bun-plugin-unocss` |
-| `@manicjs/mdx` | MDX with GFM, frontmatter, TOC extraction |
-| `@manicjs/seo` | Meta tags, Open Graph, canonical URLs |
-| `@manicjs/sitemap` | Auto-generates `sitemap.xml` |
-| `@manicjs/mcp` | Model Context Protocol endpoint |
-| `@manicjs/api-docs` | Scalar API reference UI |
+| `@manicjs/unocss`   | UnoCSS via `bun-plugin-unocss`            |
+| `@manicjs/mdx`      | MDX with GFM, frontmatter, TOC extraction |
+| `@manicjs/seo`      | Meta tags, Open Graph, canonical URLs     |
+| `@manicjs/sitemap`  | Auto-generates `sitemap.xml`              |
+| `@manicjs/mcp`      | Model Context Protocol endpoint           |
+| `@manicjs/api-docs` | Scalar API reference UI                   |
 
 ### How `bunfig.toml` Works
 

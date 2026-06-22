@@ -23,19 +23,19 @@ Manic is a **React SPA framework** (client-side rendering only — no SSR, no hy
 
 ## Quick Reference
 
-| What you need                                 | Where to look                     |
-| --------------------------------------------- | --------------------------------- |
-| Published documentation (guides, API)       | https://manic-docs.vercel.app/    |
-| LLM index / full doc bundle for agents       | [llms.txt](https://manic-docs.vercel.app/llms.txt) / [llms-full.txt](https://manic-docs.vercel.app/llms-full.txt) |
-| Project structure, files, conventions         | [references/project-structure.md] |
-| Routing (file-based, URL patterns, hooks)     | [references/routing.md]           |
-| API routes (Hono, OpenAPI, client RPC)        | [references/api-routes.md]        |
-| Config (`manic.config.ts`, `defineConfig`)    | [references/config.md]            |
-| Plugin system (creating and using plugins)    | [references/plugins.md]           |
-| Provider system (Vercel, Cloudflare, Netlify) | [references/providers.md]         |
-| Build pipeline & CLI commands                 | [references/build-and-cli.md]     |
-| Theme, transitions, env, head management      | [references/features.md]          |
-| Known issues, gotchas, AI agent pitfalls      | [references/gotchas.md]           |
+| What you need                                 | Where to look                                                                                                     |
+| --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| Published documentation (guides, API)         | https://manic-docs.vercel.app/                                                                                    |
+| LLM index / full doc bundle for agents        | [llms.txt](https://manic-docs.vercel.app/llms.txt) / [llms-full.txt](https://manic-docs.vercel.app/llms-full.txt) |
+| Project structure, files, conventions         | [references/project-structure.md]                                                                                 |
+| Routing (file-based, URL patterns, hooks)     | [references/routing.md]                                                                                           |
+| API routes (Hono, OpenAPI, client RPC)        | [references/api-routes.md]                                                                                        |
+| Config (`manic.config.ts`, `defineConfig`)    | [references/config.md]                                                                                            |
+| Plugin system (creating and using plugins)    | [references/plugins.md]                                                                                           |
+| Provider system (Vercel, Cloudflare, Netlify) | [references/providers.md]                                                                                         |
+| Build pipeline & CLI commands                 | [references/build-and-cli.md]                                                                                     |
+| Theme, transitions, env, head management      | [references/features.md]                                                                                          |
+| Known issues, gotchas, AI agent pitfalls      | [references/gotchas.md]                                                                                           |
 
 **Read the relevant reference file(s) before answering.** For debugging questions, always check [references/gotchas.md] first.
 

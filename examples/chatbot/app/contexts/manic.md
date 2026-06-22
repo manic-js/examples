@@ -36,15 +36,15 @@
 
 ## Core Information
 
-| Property         | Value                                                          |
-| ---------------- | -------------------------------------------------------------- |
-| **Package Name** | `manicjs`                                                      |
-| **Version**      | 0.12.0                                                         |
-| **Description**  | React SPA framework powered by Bun, OXC, Hono, and Tailwind v4 |
-| **License**      | GPL-3.0                                                        |
-| **Author**       | Rahuletto                                                      |
-| **Repository**   | https://github.com/Rahuletto/manic                             |
-| **Documentation** | https://manic-docs.vercel.app/                              |
+| Property          | Value                                                          |
+| ----------------- | -------------------------------------------------------------- |
+| **Package Name**  | `manicjs`                                                      |
+| **Version**       | 0.12.0                                                         |
+| **Description**   | React SPA framework powered by Bun, OXC, Hono, and Tailwind v4 |
+| **License**       | GPL-3.0                                                        |
+| **Author**        | Rahuletto                                                      |
+| **Repository**    | https://github.com/Rahuletto/manic                             |
+| **Documentation** | https://manic-docs.vercel.app/                                 |
 
 ## Runtime Requirements
 

@@ -12,11 +12,11 @@
     "format": "manic fmt"
   },
   "dependencies": {
-    "@manicjs/api-docs": "^1.0.5",
-    "@manicjs/lint": "^1.1.0",
-    "@manicjs/tailwind": "^1.0.5",
+    "@manicjs/api-docs": "^2.0.0-alpha.0",
+    "@manicjs/lint": "^2.0.0-alpha.0",
+    "@manicjs/tailwind": "^2.0.0-alpha.0",
     "hono": "^4.12.18",
-    "manicjs": "^1.1.1",
+    "manicjs": "^2.0.0-alpha.0",
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "tailwindcss": "^4.3.0"
